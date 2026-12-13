@@ -9,7 +9,7 @@
     <PackageVersion Include="coverlet.collector" Version="10.1.1" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.3.0" />
     <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="10.0.114" />
-    <PackageVersion Include="Microsoft.VisualStudio.DiagnosticsHub.BenchmarkDotNetDiagnosers" Version="18.7.37220.1" />
+    <PackageVersion Include="Microsoft.VisualStudio.DiagnosticsHub.BenchmarkDotNetDiagnosers" Version="18.13.37903.2" />
     <PackageVersion Include="SharpLSL.Native.linux-arm64" Version="$(SharpLSLNativePackageVersion)" />
     <PackageVersion Include="SharpLSL.Native.linux-x64" Version="$(SharpLSLNativePackageVersion)" />
     <PackageVersion Include="SharpLSL.Native.osx" Version="$(SharpLSLNativePackageVersion)" />
